@@ -681,189 +681,249 @@ export const routes: Readonly<
 };
 import { latlng as segments0 } from "./segments/23rd-st.js";
 import { latlng as segments1 } from "./segments/23rd-st-rev.js";
-import { latlng as segments2 } from "./segments/alley-sprint.js";
-import { latlng as segments3 } from "./segments/alley-sprint-rev.js";
-import { latlng as segments4 } from "./segments/alpe-du-zwift.js";
-import { latlng as segments5 } from "./segments/aqueduc-kom.js";
-import { latlng as segments6 } from "./segments/aqueduc-kom-rev.js";
-import { latlng as segments7 } from "./segments/ballon-sprint-rev.js";
-import { latlng as segments8 } from "./segments/boardwalk-sprint-rev.js";
-import { latlng as segments9 } from "./segments/bologna-tt.js";
-import { latlng as segments10 } from "./segments/box-hill.js";
-import { latlng as segments11 } from "./segments/breakaway-brae.js";
-import { latlng as segments12 } from "./segments/breakaway-brae-rev.js";
-import { latlng as segments13 } from "./segments/broad-st.js";
-import { latlng as segments14 } from "./segments/brooklyn-bridge-kom.js";
-import { latlng as segments15 } from "./segments/castle-kom.js";
-import { latlng as segments16 } from "./segments/center-sprint.js";
-import { latlng as segments17 } from "./segments/center-sprint-rev.js";
-import { latlng as segments18 } from "./segments/central-park-loop-rev.js";
-import { latlng as segments19 } from "./segments/champs-elysees.js";
-import { latlng as segments20 } from "./segments/champs-elysees-rev.js";
-import { latlng as segments21 } from "./segments/crit-city.js";
-import { latlng as segments22 } from "./segments/crit-city-rev.js";
-import { latlng as segments23 } from "./segments/eglise-sprint.js";
-import { latlng as segments24 } from "./segments/epic-kom.js";
-import { latlng as segments25 } from "./segments/epic-kom-rev.js";
-import { latlng as segments26 } from "./segments/fox-hill.js";
-import { latlng as segments27 } from "./segments/fuego-flats.js";
-import { latlng as segments28 } from "./segments/fuego-flats-rev.js";
-import { latlng as segments29 } from "./segments/hilly-loop.js";
-import { latlng as segments30 } from "./segments/hilly-loop-rev.js";
-import { latlng as segments31 } from "./segments/innsbruck-kom.js";
-import { latlng as segments32 } from "./segments/innsbruck-kom-rev.js";
-import { latlng as segments33 } from "./segments/innsbruck-uci-lap.js";
-import { latlng as segments34 } from "./segments/itza-kom.js";
-import { latlng as segments35 } from "./segments/jarvis-kom.js";
-import { latlng as segments36 } from "./segments/jarvis-kom-rev.js";
-import { latlng as segments37 } from "./segments/jarvis-lap.js";
-import { latlng as segments38 } from "./segments/jarvis-lap-rev.js";
-import { latlng as segments39 } from "./segments/jarvis-sprint.js";
-import { latlng as segments40 } from "./segments/jarvis-sprint-rev.js";
-import { latlng as segments41 } from "./segments/jungle-loop.js";
-import { latlng as segments42 } from "./segments/jungle-loop-rev.js";
-import { latlng as segments43 } from "./segments/keith-hill.js";
-import { latlng as segments44 } from "./segments/leith-hill.js";
-import { latlng as segments45 } from "./segments/london-loop.js";
-import { latlng as segments46 } from "./segments/london-sprint.js";
-import { latlng as segments47 } from "./segments/london-sprint-rev.js";
-import { latlng as segments48 } from "./segments/lutece-sprint.js";
-import { latlng as segments49 } from "./segments/lutece-sprint-rev.js";
-import { latlng as segments50 } from "./segments/manhattan-sprint.js";
-import { latlng as segments51 } from "./segments/manhattan-sprint-rev.js";
-import { latlng as segments52 } from "./segments/marina-sprint.js";
-import { latlng as segments53 } from "./segments/mayan-mountainside-kom.js";
-import { latlng as segments54 } from "./segments/monceau-sprint.js";
-import { latlng as segments55 } from "./segments/montmartre-kom.js";
-import { latlng as segments56 } from "./segments/new-york-kom.js";
-import { latlng as segments57 } from "./segments/new-york-kom-rev.js";
-import { latlng as segments58 } from "./segments/new-york-sprint.js";
-import { latlng as segments59 } from "./segments/new-york-sprint-rev.js";
-import { latlng as segments60 } from "./segments/petit-kom.js";
-import { latlng as segments61 } from "./segments/radio-tower-kom.js";
-import { latlng as segments62 } from "./segments/railway-sprint.js";
-import { latlng as segments63 } from "./segments/richmond-kom.js";
-import { latlng as segments64 } from "./segments/richmond-kom-rev.js";
-import { latlng as segments65 } from "./segments/richmond-sprint.js";
-import { latlng as segments66 } from "./segments/richmond-uci-course.js";
-import { latlng as segments67 } from "./segments/rooftop-kom.js";
-import { latlng as segments68 } from "./segments/sgurr-summit-north.js";
-import { latlng as segments69 } from "./segments/sgurr-summit-south.js";
-import { latlng as segments70 } from "./segments/tchou-tchou-sprint.js";
-import { latlng as segments71 } from "./segments/temple-kom-from-castle-side.js";
-import { latlng as segments72 } from "./segments/temple-kom-from-fishing-village-side.js";
-import { latlng as segments73 } from "./segments/the-grade-kom.js";
-import { latlng as segments74 } from "./segments/the-hill-kom.js";
-import { latlng as segments75 } from "./segments/the-peristyle-sprint.js";
-import { latlng as segments76 } from "./segments/the-peristyle-sprint-rev.js";
-import { latlng as segments77 } from "./segments/tidepool-sprint-rev.js";
-import { latlng as segments78 } from "./segments/titans-grove-kom.js";
-import { latlng as segments79 } from "./segments/titans-grove-kom-rev.js";
-import { latlng as segments80 } from "./segments/tower-sprint.js";
-import { latlng as segments81 } from "./segments/ventoux-kom.js";
-import { latlng as segments82 } from "./segments/volcano-circuit.js";
-import { latlng as segments83 } from "./segments/volcano-circuit-rev.js";
-import { latlng as segments84 } from "./segments/volcano-kom.js";
-import { latlng as segments85 } from "./segments/watopia-sprint.js";
-import { latlng as segments86 } from "./segments/woodland-sprint.js";
-import { latlng as segments87 } from "./segments/yorkshire-kom.js";
-import { latlng as segments88 } from "./segments/yorkshire-kom-rev.js";
-import { latlng as segments89 } from "./segments/yorkshire-sprint-rev.js";
-import { latlng as segments90 } from "./segments/zwift-kom.js";
-import { latlng as segments91 } from "./segments/zwift-kom-rev.js";
+import { latlng as segments2 } from "./segments/acropolis-sprint.js";
+import { latlng as segments3 } from "./segments/acropolis-sprint-rev.js";
+import { latlng as segments4 } from "./segments/alley-sprint.js";
+import { latlng as segments5 } from "./segments/alley-sprint-rev.js";
+import { latlng as segments6 } from "./segments/alpe-du-zwift.js";
+import { latlng as segments7 } from "./segments/aqueduc-kom.js";
+import { latlng as segments8 } from "./segments/aqueduc-kom-rev.js";
+import { latlng as segments9 } from "./segments/ballon-sprint.js";
+import { latlng as segments10 } from "./segments/ballon-sprint-rev.js";
+import { latlng as segments11 } from "./segments/boardwalk-sprint.js";
+import { latlng as segments12 } from "./segments/boardwalk-sprint-rev.js";
+import { latlng as segments13 } from "./segments/bologna-tt.js";
+import { latlng as segments14 } from "./segments/box-hill.js";
+import { latlng as segments15 } from "./segments/breakaway-brae.js";
+import { latlng as segments16 } from "./segments/breakaway-brae-rev.js";
+import { latlng as segments17 } from "./segments/broad-st.js";
+import { latlng as segments18 } from "./segments/broad-st-rev.js";
+import { latlng as segments19 } from "./segments/brooklyn-bridge-kom.js";
+import { latlng as segments20 } from "./segments/castle-kom.js";
+import { latlng as segments21 } from "./segments/castle-park-sprint.js";
+import { latlng as segments22 } from "./segments/castle-park-sprint-rev.js";
+import { latlng as segments23 } from "./segments/center-sprint.js";
+import { latlng as segments24 } from "./segments/center-sprint-rev.js";
+import { latlng as segments25 } from "./segments/central-park-loop-rev.js";
+import { latlng as segments26 } from "./segments/champions-sprint.js";
+import { latlng as segments27 } from "./segments/champs-elysees.js";
+import { latlng as segments28 } from "./segments/champs-elysees-rev.js";
+import { latlng as segments29 } from "./segments/country-sprint-rev.js";
+import { latlng as segments30 } from "./segments/crit-city.js";
+import { latlng as segments31 } from "./segments/crit-city-rev.js";
+import { latlng as segments32 } from "./segments/eglise-sprint.js";
+import { latlng as segments33 } from "./segments/epic-kom.js";
+import { latlng as segments34 } from "./segments/epic-kom-rev.js";
+import { latlng as segments35 } from "./segments/fox-hill.js";
+import { latlng as segments36 } from "./segments/fuego-flats.js";
+import { latlng as segments37 } from "./segments/fuego-flats-rev.js";
+import { latlng as segments38 } from "./segments/hilly-loop.js";
+import { latlng as segments39 } from "./segments/hilly-loop-rev.js";
+import { latlng as segments40 } from "./segments/innsbruck-kom.js";
+import { latlng as segments41 } from "./segments/innsbruck-kom-rev.js";
+import { latlng as segments42 } from "./segments/innsbruck-sprint.js";
+import { latlng as segments43 } from "./segments/innsbruck-sprint-rev.js";
+import { latlng as segments44 } from "./segments/innsbruck-uci-lap.js";
+import { latlng as segments45 } from "./segments/itza-kom.js";
+import { latlng as segments46 } from "./segments/jarvis-kom.js";
+import { latlng as segments47 } from "./segments/jarvis-kom-rev.js";
+import { latlng as segments48 } from "./segments/jarvis-lap.js";
+import { latlng as segments49 } from "./segments/jarvis-lap-rev.js";
+import { latlng as segments50 } from "./segments/jarvis-sprint.js";
+import { latlng as segments51 } from "./segments/jarvis-sprint-rev.js";
+import { latlng as segments52 } from "./segments/jungle-loop.js";
+import { latlng as segments53 } from "./segments/jungle-loop-rev.js";
+import { latlng as segments54 } from "./segments/keith-hill.js";
+import { latlng as segments55 } from "./segments/leith-hill.js";
+import { latlng as segments56 } from "./segments/london-loop.js";
+import { latlng as segments57 } from "./segments/london-sprint.js";
+import { latlng as segments58 } from "./segments/london-sprint-rev.js";
+import { latlng as segments59 } from "./segments/lutece-sprint.js";
+import { latlng as segments60 } from "./segments/lutece-sprint-rev.js";
+import { latlng as segments61 } from "./segments/manhattan-sprint.js";
+import { latlng as segments62 } from "./segments/manhattan-sprint-rev.js";
+import { latlng as segments63 } from "./segments/marina-sprint.js";
+import { latlng as segments64 } from "./segments/marina-sprint-rev.js";
+import { latlng as segments65 } from "./segments/mayan-mountainside-kom.js";
+import { latlng as segments66 } from "./segments/monceau-sprint.js";
+import { latlng as segments67 } from "./segments/montmartre-kom.js";
+import { latlng as segments68 } from "./segments/new-york-kom.js";
+import { latlng as segments69 } from "./segments/new-york-kom-rev.js";
+import { latlng as segments70 } from "./segments/new-york-sprint.js";
+import { latlng as segments71 } from "./segments/new-york-sprint-rev.js";
+import { latlng as segments72 } from "./segments/pave-sprint.js";
+import { latlng as segments73 } from "./segments/pave-sprint-rev.js";
+import { latlng as segments74 } from "./segments/petit-kom.js";
+import { latlng as segments75 } from "./segments/prime.js";
+import { latlng as segments76 } from "./segments/prime-rev.js";
+import { latlng as segments77 } from "./segments/radio-tower-kom.js";
+import { latlng as segments78 } from "./segments/railway-sprint.js";
+import { latlng as segments79 } from "./segments/richmond-kom.js";
+import { latlng as segments80 } from "./segments/richmond-kom-rev.js";
+import { latlng as segments81 } from "./segments/richmond-sprint.js";
+import { latlng as segments82 } from "./segments/richmond-sprint-rev.js";
+import { latlng as segments83 } from "./segments/richmond-uci-course.js";
+import { latlng as segments84 } from "./segments/rooftop-kom.js";
+import { latlng as segments85 } from "./segments/sasquatch-sprint.js";
+import { latlng as segments86 } from "./segments/sasquatch-sprint-rev.js";
+import { latlng as segments87 } from "./segments/sgurr-summit-north.js";
+import { latlng as segments88 } from "./segments/sgurr-summit-south.js";
+import { latlng as segments89 } from "./segments/shisa-sprint.js";
+import { latlng as segments90 } from "./segments/shisa-sprint-rev.js";
+import { latlng as segments91 } from "./segments/stoneway-sprint.js";
+import { latlng as segments92 } from "./segments/stoneway-sprint-rev.js";
+import { latlng as segments93 } from "./segments/tchou-tchou-sprint.js";
+import { latlng as segments94 } from "./segments/temple-kom-from-castle-side.js";
+import { latlng as segments95 } from "./segments/temple-kom-from-fishing-village-side.js";
+import { latlng as segments96 } from "./segments/the-clyde-kicker.js";
+import { latlng as segments97 } from "./segments/the-grade-kom.js";
+import { latlng as segments98 } from "./segments/the-hill-kom.js";
+import { latlng as segments99 } from "./segments/the-peristyle-sprint.js";
+import { latlng as segments100 } from "./segments/the-peristyle-sprint-rev.js";
+import { latlng as segments101 } from "./segments/tidepool-sprint.js";
+import { latlng as segments102 } from "./segments/tidepool-sprint-rev.js";
+import { latlng as segments103 } from "./segments/titans-grove-kom.js";
+import { latlng as segments104 } from "./segments/titans-grove-kom-rev.js";
+import { latlng as segments105 } from "./segments/tower-sprint.js";
+import { latlng as segments106 } from "./segments/tower-sprint-rev.js";
+import { latlng as segments107 } from "./segments/ventoux-kom.js";
+import { latlng as segments108 } from "./segments/village-sprint.js";
+import { latlng as segments109 } from "./segments/village-sprint-rev.js";
+import { latlng as segments110 } from "./segments/volcano-circuit.js";
+import { latlng as segments111 } from "./segments/volcano-circuit-rev.js";
+import { latlng as segments112 } from "./segments/volcano-kom.js";
+import { latlng as segments113 } from "./segments/watopia-sprint.js";
+import { latlng as segments114 } from "./segments/woodland-sprint.js";
+import { latlng as segments115 } from "./segments/woodland-sprint-rev.js";
+import { latlng as segments116 } from "./segments/yorkshire-kom.js";
+import { latlng as segments117 } from "./segments/yorkshire-kom-rev.js";
+import { latlng as segments118 } from "./segments/yorkshire-sprint.js";
+import { latlng as segments119 } from "./segments/yorkshire-sprint-rev.js";
+import { latlng as segments120 } from "./segments/zwift-kom.js";
+import { latlng as segments121 } from "./segments/zwift-kom-rev.js";
 export const segments: Readonly<
   Record<string, StreamData["latlng"] | undefined>
 > = {
   "23rd-st": segments0,
   "23rd-st-rev": segments1,
-  "alley-sprint": segments2,
-  "alley-sprint-rev": segments3,
-  "alpe-du-zwift": segments4,
-  "aqueduc-kom": segments5,
-  "aqueduc-kom-rev": segments6,
-  "ballon-sprint-rev": segments7,
-  "boardwalk-sprint-rev": segments8,
-  "bologna-tt": segments9,
-  "box-hill": segments10,
-  "breakaway-brae": segments11,
-  "breakaway-brae-rev": segments12,
-  "broad-st": segments13,
-  "brooklyn-bridge-kom": segments14,
-  "castle-kom": segments15,
-  "center-sprint": segments16,
-  "center-sprint-rev": segments17,
-  "central-park-loop-rev": segments18,
-  "champs-elysees": segments19,
-  "champs-elysees-rev": segments20,
-  "crit-city": segments21,
-  "crit-city-rev": segments22,
-  "eglise-sprint": segments23,
-  "epic-kom": segments24,
-  "epic-kom-rev": segments25,
-  "fox-hill": segments26,
-  "fuego-flats": segments27,
-  "fuego-flats-rev": segments28,
-  "hilly-loop": segments29,
-  "hilly-loop-rev": segments30,
-  "innsbruck-kom": segments31,
-  "innsbruck-kom-rev": segments32,
-  "innsbruck-uci-lap": segments33,
-  "itza-kom": segments34,
-  "jarvis-kom": segments35,
-  "jarvis-kom-rev": segments36,
-  "jarvis-lap": segments37,
-  "jarvis-lap-rev": segments38,
-  "jarvis-sprint": segments39,
-  "jarvis-sprint-rev": segments40,
-  "jungle-loop": segments41,
-  "jungle-loop-rev": segments42,
-  "keith-hill": segments43,
-  "leith-hill": segments44,
-  "london-loop": segments45,
-  "london-sprint": segments46,
-  "london-sprint-rev": segments47,
-  "lutece-sprint": segments48,
-  "lutece-sprint-rev": segments49,
-  "manhattan-sprint": segments50,
-  "manhattan-sprint-rev": segments51,
-  "marina-sprint": segments52,
-  "mayan-mountainside-kom": segments53,
-  "monceau-sprint": segments54,
-  "montmartre-kom": segments55,
-  "new-york-kom": segments56,
-  "new-york-kom-rev": segments57,
-  "new-york-sprint": segments58,
-  "new-york-sprint-rev": segments59,
-  "petit-kom": segments60,
-  "radio-tower-kom": segments61,
-  "railway-sprint": segments62,
-  "richmond-kom": segments63,
-  "richmond-kom-rev": segments64,
-  "richmond-sprint": segments65,
-  "richmond-uci-course": segments66,
-  "rooftop-kom": segments67,
-  "sgurr-summit-north": segments68,
-  "sgurr-summit-south": segments69,
-  "tchou-tchou-sprint": segments70,
-  "temple-kom-from-castle-side": segments71,
-  "temple-kom-from-fishing-village-side": segments72,
-  "the-grade-kom": segments73,
-  "the-hill-kom": segments74,
-  "the-peristyle-sprint": segments75,
-  "the-peristyle-sprint-rev": segments76,
-  "tidepool-sprint-rev": segments77,
-  "titans-grove-kom": segments78,
-  "titans-grove-kom-rev": segments79,
-  "tower-sprint": segments80,
-  "ventoux-kom": segments81,
-  "volcano-circuit": segments82,
-  "volcano-circuit-rev": segments83,
-  "volcano-kom": segments84,
-  "watopia-sprint": segments85,
-  "woodland-sprint": segments86,
-  "yorkshire-kom": segments87,
-  "yorkshire-kom-rev": segments88,
-  "yorkshire-sprint-rev": segments89,
-  "zwift-kom": segments90,
-  "zwift-kom-rev": segments91,
+  "acropolis-sprint": segments2,
+  "acropolis-sprint-rev": segments3,
+  "alley-sprint": segments4,
+  "alley-sprint-rev": segments5,
+  "alpe-du-zwift": segments6,
+  "aqueduc-kom": segments7,
+  "aqueduc-kom-rev": segments8,
+  "ballon-sprint": segments9,
+  "ballon-sprint-rev": segments10,
+  "boardwalk-sprint": segments11,
+  "boardwalk-sprint-rev": segments12,
+  "bologna-tt": segments13,
+  "box-hill": segments14,
+  "breakaway-brae": segments15,
+  "breakaway-brae-rev": segments16,
+  "broad-st": segments17,
+  "broad-st-rev": segments18,
+  "brooklyn-bridge-kom": segments19,
+  "castle-kom": segments20,
+  "castle-park-sprint": segments21,
+  "castle-park-sprint-rev": segments22,
+  "center-sprint": segments23,
+  "center-sprint-rev": segments24,
+  "central-park-loop-rev": segments25,
+  "champions-sprint": segments26,
+  "champs-elysees": segments27,
+  "champs-elysees-rev": segments28,
+  "country-sprint-rev": segments29,
+  "crit-city": segments30,
+  "crit-city-rev": segments31,
+  "eglise-sprint": segments32,
+  "epic-kom": segments33,
+  "epic-kom-rev": segments34,
+  "fox-hill": segments35,
+  "fuego-flats": segments36,
+  "fuego-flats-rev": segments37,
+  "hilly-loop": segments38,
+  "hilly-loop-rev": segments39,
+  "innsbruck-kom": segments40,
+  "innsbruck-kom-rev": segments41,
+  "innsbruck-sprint": segments42,
+  "innsbruck-sprint-rev": segments43,
+  "innsbruck-uci-lap": segments44,
+  "itza-kom": segments45,
+  "jarvis-kom": segments46,
+  "jarvis-kom-rev": segments47,
+  "jarvis-lap": segments48,
+  "jarvis-lap-rev": segments49,
+  "jarvis-sprint": segments50,
+  "jarvis-sprint-rev": segments51,
+  "jungle-loop": segments52,
+  "jungle-loop-rev": segments53,
+  "keith-hill": segments54,
+  "leith-hill": segments55,
+  "london-loop": segments56,
+  "london-sprint": segments57,
+  "london-sprint-rev": segments58,
+  "lutece-sprint": segments59,
+  "lutece-sprint-rev": segments60,
+  "manhattan-sprint": segments61,
+  "manhattan-sprint-rev": segments62,
+  "marina-sprint": segments63,
+  "marina-sprint-rev": segments64,
+  "mayan-mountainside-kom": segments65,
+  "monceau-sprint": segments66,
+  "montmartre-kom": segments67,
+  "new-york-kom": segments68,
+  "new-york-kom-rev": segments69,
+  "new-york-sprint": segments70,
+  "new-york-sprint-rev": segments71,
+  "pave-sprint": segments72,
+  "pave-sprint-rev": segments73,
+  "petit-kom": segments74,
+  prime: segments75,
+  "prime-rev": segments76,
+  "radio-tower-kom": segments77,
+  "railway-sprint": segments78,
+  "richmond-kom": segments79,
+  "richmond-kom-rev": segments80,
+  "richmond-sprint": segments81,
+  "richmond-sprint-rev": segments82,
+  "richmond-uci-course": segments83,
+  "rooftop-kom": segments84,
+  "sasquatch-sprint": segments85,
+  "sasquatch-sprint-rev": segments86,
+  "sgurr-summit-north": segments87,
+  "sgurr-summit-south": segments88,
+  "shisa-sprint": segments89,
+  "shisa-sprint-rev": segments90,
+  "stoneway-sprint": segments91,
+  "stoneway-sprint-rev": segments92,
+  "tchou-tchou-sprint": segments93,
+  "temple-kom-from-castle-side": segments94,
+  "temple-kom-from-fishing-village-side": segments95,
+  "the-clyde-kicker": segments96,
+  "the-grade-kom": segments97,
+  "the-hill-kom": segments98,
+  "the-peristyle-sprint": segments99,
+  "the-peristyle-sprint-rev": segments100,
+  "tidepool-sprint": segments101,
+  "tidepool-sprint-rev": segments102,
+  "titans-grove-kom": segments103,
+  "titans-grove-kom-rev": segments104,
+  "tower-sprint": segments105,
+  "tower-sprint-rev": segments106,
+  "ventoux-kom": segments107,
+  "village-sprint": segments108,
+  "village-sprint-rev": segments109,
+  "volcano-circuit": segments110,
+  "volcano-circuit-rev": segments111,
+  "volcano-kom": segments112,
+  "watopia-sprint": segments113,
+  "woodland-sprint": segments114,
+  "woodland-sprint-rev": segments115,
+  "yorkshire-kom": segments116,
+  "yorkshire-kom-rev": segments117,
+  "yorkshire-sprint": segments118,
+  "yorkshire-sprint-rev": segments119,
+  "zwift-kom": segments120,
+  "zwift-kom-rev": segments121,
 };
