@@ -1646,7 +1646,7 @@ export const routes = [
     id: 1127056801,
     slug: "neokyo-crit-course",
     segments: ["alley-sprint-rev", "castle-park-sprint-rev"],
-    stravaSegmentId: 30480835,
+    stravaSegmentId: 42371226,
     zwiftInsiderPath: "neokyo-crit-course",
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/makuri-islands/route/neokyo-crit-course",
