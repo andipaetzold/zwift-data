@@ -1,3 +1,10 @@
+# [2.2.0](https://github.com/andipaetzold/zwift-data/compare/v2.1.2...v2.2.0) (2026-12-11)
+
+
+### Features
+
+* December 2026 update ([#242](https://github.com/andipaetzold/zwift-data/issues/242)) ([c80a063](https://github.com/andipaetzold/zwift-data/commit/c80a0637bfa28f24ef4ada1af9bc455550960fe8))
+
 ## [2.1.2](https://github.com/andipaetzold/zwift-data/compare/v2.1.1...v2.1.2) (2026-10-29)
 
 
