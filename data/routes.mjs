@@ -2158,6 +2158,7 @@ export const routes = [
       "woodland-sprint-rev",
       "sasquatch-sprint-rev",
       "acropolis-sprint-rev",
+      "stoneway-sprint-rev",
       "titans-grove-kom",
       "watopia-sprint-rev",
       "zwift-kom-rev",
@@ -2304,6 +2305,7 @@ export const routes = [
       "woodland-sprint-rev",
       "sasquatch-sprint-rev",
       "acropolis-sprint-rev",
+      "stoneway-sprint-rev",
       "titans-grove-kom",
       "watopia-sprint-rev",
       "zwift-kom-rev",
@@ -2367,7 +2369,7 @@ export const routes = [
   {
     id: 226950646,
     slug: "mayan-san-remo",
-    segments: ["mayan-mountainside-kom", "itza-kom"],
+    segments: ["mayan-mountainside-kom", "itza-kom", "acropolis-sprint-rev"],
     stravaSegmentId: 37098607,
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/watopia/route/mayan-san-remo",
@@ -2920,7 +2922,11 @@ export const routes = [
     id: 2888820995,
     slug: "danger-noodle",
     stravaSegmentId: 38326016,
-    segments: ["titans-grove-kom", "titans-grove-kom-rev"],
+    segments: [
+      "watopia-sprint-rev",
+      "titans-grove-kom",
+      "titans-grove-kom-rev",
+    ],
     zwiftInsiderPath: "danger-noodle",
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/watopia/route/danger-noodle",
