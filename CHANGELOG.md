@@ -1,3 +1,10 @@
+## [2.2.1](https://github.com/andipaetzold/zwift-data/compare/v2.2.0...v2.2.1) (2026-12-11)
+
+
+### Bug Fixes
+
+* map the missing Strava segments ([#239](https://github.com/andipaetzold/zwift-data/issues/239)) ([9090ec7](https://github.com/andipaetzold/zwift-data/commit/9090ec7be21e90c83af01da449b122d0728fa26e))
+
 # [2.2.0](https://github.com/andipaetzold/zwift-data/compare/v2.1.2...v2.2.0) (2026-12-11)
 
 
