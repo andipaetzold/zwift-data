@@ -694,6 +694,7 @@ export const routes = [
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/richmond/route/2015-uci-worlds-course",
     zwifterBikesPath: "2015-uci-worlds-course",
+    invalidSegments: ["broad-st-rev"],
   },
   {
     id: 1545087483,
@@ -1033,7 +1034,7 @@ export const routes = [
   {
     id: 947394567,
     slug: "downtown-dolphin",
-    segments: ["crit-city-rev", "prime-rev"],
+    segments: ["crit-city-rev", "prime"],
     experience: null,
     stravaSegmentId: 22445564,
     zwiftInsiderPath: "downtown-dolphin",
@@ -1223,6 +1224,7 @@ export const routes = [
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/richmond/route/libby-hill-after-party",
     zwifterBikesPath: "libby-hill-after-party",
+    invalidSegments: ["broad-st-rev"],
   },
   {
     id: 2165880404,
@@ -1292,7 +1294,7 @@ export const routes = [
   {
     id: 948831673,
     slug: "richmond-rollercoaster",
-    segments: ["richmond-sprint"],
+    segments: ["richmond-sprint-rev"],
     experience: null,
     stravaSegmentId: 22900025,
     zwiftInsiderPath: "richmond-rollercoaster",
@@ -1523,7 +1525,7 @@ export const routes = [
   {
     id: 3379779247,
     slug: "three-village-loop",
-    segments: ["castle-kom", "country-sprint"],
+    segments: ["castle-kom", "country-sprint-rev"],
     stravaSegmentId: 28433076,
     zwiftInsiderPath: "three-village-loop",
     whatsOnZwiftUrl:
@@ -1533,7 +1535,7 @@ export const routes = [
   {
     id: 2653858696,
     slug: "two-village-loop",
-    segments: ["country-sprint", "village-sprint"],
+    segments: ["country-sprint", "village-sprint-rev"],
     stravaSegmentId: 28433439,
     zwiftInsiderPath: "two-village-loop",
     whatsOnZwiftUrl:
@@ -1543,7 +1545,7 @@ export const routes = [
   {
     id: 3367186349,
     slug: "sukis-playground",
-    segments: ["country-sprint"],
+    segments: ["country-sprint-rev"],
     stravaSegmentId: 29009511,
     zwiftInsiderPath: "sukis-playground",
     whatsOnZwiftUrl:
@@ -1730,7 +1732,7 @@ export const routes = [
   {
     id: 3914529041,
     slug: "wandering-flats",
-    segments: ["country-sprint", "tower-sprint-rev", "alley-sprint-rev"],
+    segments: ["country-sprint-rev", "tower-sprint-rev", "alley-sprint-rev"],
     stravaSegmentId: 30408380,
     zwiftInsiderPath: "wandering-flats",
     whatsOnZwiftUrl:
@@ -1930,7 +1932,7 @@ export const routes = [
   {
     id: 211138252,
     slug: "island-outskirts",
-    segments: ["shisa-sprint-rev", "tidepool-sprint"],
+    segments: ["shisa-sprint", "tidepool-sprint"],
     stravaSegmentId: 33237309,
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/makuri-islands/route/island-outskirts",
@@ -1953,7 +1955,7 @@ export const routes = [
     segments: [
       "village-sprint-rev",
       "country-sprint-rev",
-      "shisa-sprint-rev",
+      "shisa-sprint",
       "tidepool-sprint",
     ],
     stravaSegmentId: 33238095,
@@ -1970,7 +1972,7 @@ export const routes = [
       "country-sprint-rev",
       "alley-sprint-rev",
       "castle-park-sprint",
-      "shisa-sprint",
+      "shisa-sprint-rev",
     ],
     stravaSegmentId: 33237747,
     whatsOnZwiftUrl:
@@ -1997,7 +1999,7 @@ export const routes = [
   {
     id: 1760877317,
     slug: "bridges-and-boardwalks",
-    segments: ["boardwalk-sprint", "shisa-sprint"],
+    segments: ["boardwalk-sprint", "shisa-sprint-rev"],
     stravaSegmentId: 33221600,
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/makuri-islands/route/bridges-and-boardwalks",
@@ -2007,7 +2009,7 @@ export const routes = [
   {
     id: 2140131142,
     slug: "island-hopper",
-    segments: ["boardwalk-sprint", "tidepool-sprint", "shisa-sprint-rev"],
+    segments: ["boardwalk-sprint", "tidepool-sprint", "shisa-sprint"],
     stravaSegmentId: 33236919,
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/makuri-islands/route/island-hopper",
@@ -2017,7 +2019,7 @@ export const routes = [
   {
     id: 4258943387,
     slug: "turf-n-surf",
-    segments: ["alley-sprint", "shisa-sprint-rev"],
+    segments: ["alley-sprint", "shisa-sprint"],
     stravaSegmentId: 33238344,
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/makuri-islands/route/turf-n-surf",
@@ -2262,6 +2264,7 @@ export const routes = [
   {
     id: 3706527503,
     slug: "castle-crit",
+    segments: ["village-sprint"],
     stravaSegmentId: 30326079,
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/makuri-islands/route/castle-crit",
@@ -2271,6 +2274,7 @@ export const routes = [
   {
     id: 1033940053,
     slug: "castle-crit-run",
+    segments: ["village-sprint"],
     stravaSegmentId: 30326079,
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/makuri-islands/route/castle-crit-run",
@@ -2630,6 +2634,7 @@ export const routes = [
       "https://whatsonzwift.com/world/richmond/route/richmond-loop-around",
     zwiftInsiderPath: "richmond-loop-around",
     zwifterBikesPath: "richmond-loop-around",
+    invalidSegments: ["broad-st-rev"],
   },
   {
     id: 1384155764,
@@ -2844,6 +2849,7 @@ export const routes = [
   {
     id: 2826340040,
     slug: "outer-scotland",
+    segments: ["the-clyde-kicker", "champions-sprint"],
     stravaSegmentId: 34255102,
     zwiftInsiderPath: "outer-scotland",
     whatsOnZwiftUrl:
@@ -2967,9 +2973,13 @@ export const routes = [
     slug: "sacre-bleu",
     stravaSegmentId: 39270823,
     segments: [
+      "pave-sprint-rev",
       "aqueduc-kom-rev",
       "ballon-sprint-rev",
+      "marina-sprint-rev",
+      "ballon-sprint",
       "aqueduc-kom",
+      "pave-sprint",
       "marina-sprint",
     ],
     zwiftInsiderPath: "sacre-bleu",
@@ -2979,7 +2989,12 @@ export const routes = [
     id: 319138658,
     slug: "three-musketeers",
     stravaSegmentId: 38873256,
-    segments: ["aqueduc-kom-rev", "ballon-sprint-rev"],
+    segments: [
+      "pave-sprint-rev",
+      "aqueduc-kom-rev",
+      "ballon-sprint-rev",
+      "marina-sprint-rev",
+    ],
     zwiftInsiderPath: "three-musketeers",
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/france/route/three-musketeers",
@@ -3004,6 +3019,7 @@ export const routes = [
   {
     id: 2143464829,
     slug: "bon-voyage",
+    segments: ["pave-sprint-rev"],
     stravaSegmentId: 39240977,
     zwiftInsiderPath: "bon-voyage",
     whatsOnZwiftUrl: "https://whatsonzwift.com/world/france/route/bon-voyage",
@@ -3021,7 +3037,7 @@ export const routes = [
     id: 1538375239,
     slug: "gentil-8",
     stravaSegmentId: 38856602,
-    segments: ["petit-kom"],
+    segments: ["ballon-sprint", "petit-kom"],
     zwiftInsiderPath: "gentil-8",
     whatsOnZwiftUrl: "https://whatsonzwift.com/world/france/route/gentil-8",
     zwifterBikesPath: "gentil-8",
@@ -3050,7 +3066,7 @@ export const routes = [
     id: 1793712753,
     slug: "hell-of-the-north",
     stravaSegmentId: 38859707,
-    segments: ["petit-kom"],
+    segments: ["ballon-sprint", "petit-kom"],
     zwiftInsiderPath: "hell-of-the-north",
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/france/route/hell-of-the-north",
@@ -3096,7 +3112,13 @@ export const routes = [
     id: 3974965857,
     slug: "knights-of-the-roundabout",
     stravaSegmentId: 38859646,
-    segments: ["aqueduc-kom", "petit-kom"],
+    segments: [
+      "ballon-sprint",
+      "aqueduc-kom",
+      "pave-sprint",
+      "marina-sprint-rev",
+      "petit-kom",
+    ],
     zwiftInsiderPath: "knights-of-the-roundabout",
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/france/route/knights-of-the-roundabout",
@@ -3180,7 +3202,7 @@ export const routes = [
     segments: [
       "alley-sprint-rev",
       "railway-sprint",
-      "shisa-sprint-rev",
+      "shisa-sprint",
       "castle-park-sprint",
       "rooftop-kom",
       "tower-sprint-rev",
@@ -3516,6 +3538,7 @@ export const routes = [
     stravaSegmentId: 40657307,
     zwifterBikesPath: "cobbled-crown",
     zwiftInsiderPath: "cobbled-crown",
+    invalidSegments: ["broad-st-rev"],
   },
   {
     id: 2833089100,
@@ -3544,6 +3567,7 @@ export const routes = [
       "jarvis-sprint-rev",
       "jarvis-kom-rev",
       "watopia-sprint-rev",
+      "woodland-sprint-rev",
       "sasquatch-sprint-rev",
       "the-grade-kom",
     ],
