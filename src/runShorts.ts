@@ -103,6 +103,7 @@ export const runShorts: ReadonlyArray<RunShort> = (
       "SLTRun2022purple_thumb",
     ],
     [2527667682, "PRRC", "PRRC2019"],
+    [2529051246, "Tour de Zwift 2027", "TourDeZwift2027_thumb"],
     [2534535714, "ZA Run Team In Season", "ZARunInSeason2022_thumb"],
     [2584610635, "CredoTri", "CredoTriRun2022_thumb"],
     [2642396308, "Team Zoot 2022", "TeamZootRun2022_thumb"],

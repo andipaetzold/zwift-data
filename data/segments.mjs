@@ -289,6 +289,8 @@ export const segments = [
       "https://whatsonzwift.com/world/watopia/segment/sprint/reverse",
     distance: 0.2,
     zwifterBikesPath: "watopia-sprint-reverse",
+    stravaSegmentId: 42371196,
+    stravaSegmentUrl: "https://www.strava.com/segments/42371196",
   },
   {
     name: "Yorkshire Sprint",
@@ -1152,6 +1154,9 @@ export const segments = [
     world: "watopia",
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/watopia/segment/stoneway-sprint/forward",
+    stravaSegmentId: 38152286,
+    stravaSegmentUrl: "https://www.strava.com/segments/38152286",
+    zwifterBikesPath: "stoneway-sprint",
   },
   {
     name: "Stoneway Sprint Rev.",
@@ -1162,6 +1167,9 @@ export const segments = [
     world: "watopia",
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/watopia/segment/stoneway-sprint/reverse",
+    stravaSegmentId: 38152293,
+    stravaSegmentUrl: "https://www.strava.com/segments/38152293",
+    zwifterBikesPath: "stoneway-sprint-reverse",
   },
   {
     name: "Acropolis Sprint",
@@ -1172,6 +1180,9 @@ export const segments = [
     world: "watopia",
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/watopia/segment/acropolis-sprint/forward",
+    stravaSegmentId: 38152309,
+    stravaSegmentUrl: "https://www.strava.com/segments/38152309",
+    zwifterBikesPath: "acropolis-sprint",
   },
   {
     name: "Acropolis Sprint Rev.",
@@ -1182,6 +1193,9 @@ export const segments = [
     world: "watopia",
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/watopia/segment/acropolis-sprint/reverse",
+    stravaSegmentId: 38152312,
+    stravaSegmentUrl: "https://www.strava.com/segments/38152312",
+    zwifterBikesPath: "acropolis-sprint-reverse",
   },
   {
     name: "Sasquatch Sprint",
@@ -1477,5 +1491,98 @@ export const segments = [
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/makuri-islands/segment/tidepool-sprint/reverse",
     stravaSegmentUrl: "https://www.strava.com/segments/38169055",
+  },
+  {
+    name: "Caldera Cruiser",
+    slug: "caldera-cruiser",
+    whatsOnZwiftUrl:
+      "https://whatsonzwift.com/world/watopia/segment/caldera-cruiser/forward",
+    type: "segment",
+    world: "watopia",
+    distance: 4,
+    elevation: 9,
+    avgIncline: 0,
+    stravaSegmentId: 42385702,
+    stravaSegmentUrl: "https://www.strava.com/segments/42385702",
+  },
+  {
+    name: "Caldera Cruiser Rev.",
+    slug: "caldera-cruiser-rev",
+    whatsOnZwiftUrl:
+      "https://whatsonzwift.com/world/watopia/segment/caldera-cruiser-reverse/reverse",
+    type: "segment",
+    world: "watopia",
+    distance: 4,
+    elevation: 9,
+    avgIncline: 0,
+    stravaSegmentId: 42374295,
+    stravaSegmentUrl: "https://www.strava.com/segments/42374295",
+  },
+  {
+    name: "Lightning Lap",
+    slug: "lightning-lap",
+    whatsOnZwiftUrl:
+      "https://whatsonzwift.com/world/watopia/segment/lightning-lap/forward",
+    type: "segment",
+    world: "watopia",
+    distance: 5,
+    elevation: 0,
+    avgIncline: 0,
+    stravaSegmentId: 42385728,
+    stravaSegmentUrl: "https://www.strava.com/segments/42385728",
+  },
+  {
+    name: "Lightning Lap Rev.",
+    slug: "lightning-lap-rev",
+    whatsOnZwiftUrl:
+      "https://whatsonzwift.com/world/watopia/segment/lightning-lap/reverse",
+    type: "segment",
+    world: "watopia",
+    distance: 5,
+    elevation: 0,
+    avgIncline: 0,
+    stravaSegmentId: 42460888,
+    stravaSegmentUrl: "https://www.strava.com/segments/42460888",
+  },
+  {
+    name: "Seafoam Circuit Rev.",
+    slug: "seafoam-circuit-rev",
+    whatsOnZwiftUrl:
+      "https://whatsonzwift.com/world/watopia/segment/seafoam-circuit/reverse",
+    type: "segment",
+    world: "watopia",
+    distance: 3.5,
+    elevation: 18,
+    avgIncline: 0,
+    stravaSegmentId: 42380450,
+    stravaSegmentUrl: "https://www.strava.com/segments/42380450",
+  },
+  {
+    name: "Sunset Sprint",
+    slug: "sunset-sprint",
+    whatsOnZwiftUrl:
+      "https://whatsonzwift.com/world/watopia/segment/sunset-sprint/forward",
+    type: "sprint",
+    world: "watopia",
+    distance: 0.257,
+    elevation: 0,
+    avgIncline: -0.2,
+    stravaSegmentId: 42385739,
+    stravaSegmentUrl: "https://www.strava.com/segments/42385739",
+    zwifterBikesPath: "sunset-sprint",
+  },
+  {
+    name: "Sunset Sprint Rev.",
+    slug: "sunset-sprint-rev",
+    whatsOnZwiftUrl:
+      "https://whatsonzwift.com/world/watopia/segment/sunset-sprint-reverse/reverse",
+    type: "sprint",
+    world: "watopia",
+    distance: 0.255,
+    elevation: 0,
+    avgIncline: -0.4,
+    stravaSegmentId: 42385747,
+    stravaSegmentUrl: "https://www.strava.com/segments/42385747",
+    zwifterBikesPath: "sunset-sprint-reverse",
   },
 ];
