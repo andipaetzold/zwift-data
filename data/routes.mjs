@@ -2938,13 +2938,15 @@ export const routes = [
       "https://whatsonzwift.com/world/watopia/route/danger-noodle",
     zwifterBikesPath: "danger-noodle",
   },
-  // {
-  //   id: 3961473046,
-  //   slug: "hilltop-hustle",
-  //   segments: ["the-grade-kom", "the-grade-sprint-rev", "sasquatch-sprint"],
-  //   whatsOnZwiftUrl:
-  //     "https://whatsonzwift.com/world/watopia/route/hilltop-hustle",
-  // },
+  {
+    id: 3961473046,
+    slug: "hilltop-hustle",
+    stravaSegmentId: 39270834,
+    segments: ["the-grade-kom", "the-grade-sprint-rev", "sasquatch-sprint"],
+    whatsOnZwiftUrl:
+      "https://whatsonzwift.com/world/watopia/route/hilltop-hustle",
+    zwiftInsiderPath: "hilltop-hustle",
+  },
   {
     id: 1367364772,
     slug: "neon-after-party",

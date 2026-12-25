@@ -120,250 +120,251 @@ import { altitude as routes117 } from "./routes/harrogate-circuit.js";
 import { altitude as routes118 } from "./routes/harrogate-circuit-rev.js";
 import { altitude as routes119 } from "./routes/heart-of-montmartre.js";
 import { altitude as routes120 } from "./routes/hell-of-the-north.js";
-import { altitude as routes121 } from "./routes/hilltop-hustle-run.js";
-import { altitude as routes122 } from "./routes/hilly-route.js";
-import { altitude as routes123 } from "./routes/hilly-route-rev.js";
-import { altitude as routes124 } from "./routes/hilly-route-rev-run.js";
-import { altitude as routes125 } from "./routes/hot-laps.js";
-import { altitude as routes126 } from "./routes/hudson-hustle.js";
-import { altitude as routes127 } from "./routes/innsbruck-kom-after-party.js";
-import { altitude as routes128 } from "./routes/innsbruckring.js";
-import { altitude as routes129 } from "./routes/island-hopper.js";
-import { altitude as routes130 } from "./routes/island-interlude.js";
-import { altitude as routes131 } from "./routes/island-outskirts.js";
-import { altitude as routes132 } from "./routes/issendorf-express.js";
-import { altitude as routes133 } from "./routes/italian-villas-circuit.js";
-import { altitude as routes134 } from "./routes/its-a-bit-sgurry.js";
-import { altitude as routes135 } from "./routes/its-really-sgurry.js";
-import { altitude as routes136 } from "./routes/itza-climb-finish.js";
-import { altitude as routes137 } from "./routes/itza-party.js";
-import { altitude as routes138 } from "./routes/jarvis-seaside-sprint.js";
-import { altitude as routes139 } from "./routes/jons-route.js";
-import { altitude as routes140 } from "./routes/jungle-circuit.js";
-import { altitude as routes141 } from "./routes/jungle-circuit-rev.js";
-import { altitude as routes142 } from "./routes/jungle-circuit-reverse-run.js";
-import { altitude as routes143 } from "./routes/jungle-circuit-run.js";
-import { altitude as routes144 } from "./routes/jurassic-coast.js";
-import { altitude as routes145 } from "./routes/kappa-quest.js";
-import { altitude as routes146 } from "./routes/kappa-quest-reverse.js";
-import { altitude as routes147 } from "./routes/kaze-kicker.js";
-import { altitude as routes148 } from "./routes/keith-hill-after-party.js";
-import { altitude as routes149 } from "./routes/knickerbocker.js";
-import { altitude as routes150 } from "./routes/knickerbocker-reverse.js";
-import { altitude as routes151 } from "./routes/knights-of-the-roundabout.js";
-import { altitude as routes152 } from "./routes/la-boucle.js";
-import { altitude as routes153 } from "./routes/la-reine.js";
-import { altitude as routes154 } from "./routes/lady-liberty.js";
-import { altitude as routes155 } from "./routes/laguardia-after-party.js";
-import { altitude as routes156 } from "./routes/laguardia-loop.js";
-import { altitude as routes157 } from "./routes/laguardia-loop-reverse.js";
-import { altitude as routes158 } from "./routes/laps-camera-traction.js";
-import { altitude as routes159 } from "./routes/lava-legs.js";
-import { altitude as routes160 } from "./routes/legends-and-lava.js";
-import { altitude as routes161 } from "./routes/leith-hill-after-party.js";
-import { altitude as routes162 } from "./routes/libby-hill-after-party.js";
-import { altitude as routes163 } from "./routes/lightning-lap-run.js";
-import { altitude as routes164 } from "./routes/loch-loop.js";
-import { altitude as routes165 } from "./routes/loch-loop-run.js";
-import { altitude as routes166 } from "./routes/london-8.js";
-import { altitude as routes167 } from "./routes/london-8-rev.js";
-import { altitude as routes168 } from "./routes/london-calling.js";
-import { altitude as routes169 } from "./routes/london-classique.js";
-import { altitude as routes170 } from "./routes/london-flat.js";
-import { altitude as routes171 } from "./routes/london-loop.js";
-import { altitude as routes172 } from "./routes/london-loop-rev.js";
-import { altitude as routes173 } from "./routes/london-the-prl-full.js";
-import { altitude as routes174 } from "./routes/london-triple-loops.js";
-import { altitude as routes175 } from "./routes/london-uprising.js";
-import { altitude as routes176 } from "./routes/loop-de-loop.js";
-import { altitude as routes177 } from "./routes/loop-de-loop-de-loop.js";
-import { altitude as routes178 } from "./routes/loop-de-loop-run.js";
-import { altitude as routes179 } from "./routes/loopin-lava.js";
-import { altitude as routes180 } from "./routes/loopipelago.js";
-import { altitude as routes181 } from "./routes/lutece-express.js";
-import { altitude as routes182 } from "./routes/lutece-express-run.js";
-import { altitude as routes183 } from "./routes/lutscher.js";
-import { altitude as routes184 } from "./routes/lutscher-ccw.js";
-import { altitude as routes185 } from "./routes/macaron.js";
-import { altitude as routes186 } from "./routes/makuri-40.js";
-import { altitude as routes187 } from "./routes/makuri-madness.js";
-import { altitude as routes188 } from "./routes/makuri-pretzel.js";
-import { altitude as routes189 } from "./routes/may-field.js";
-import { altitude as routes190 } from "./routes/mayan-8.js";
-import { altitude as routes191 } from "./routes/mayan-bridge-loop.js";
-import { altitude as routes192 } from "./routes/mayan-mash.js";
-import { altitude as routes193 } from "./routes/mayan-san-remo.js";
-import { altitude as routes194 } from "./routes/mech-isle-loop.js";
-import { altitude as routes195 } from "./routes/mech-isle-loop-run.js";
-import { altitude as routes196 } from "./routes/mech-isle-mayhem.js";
-import { altitude as routes197 } from "./routes/medio-fondo.js";
-import { altitude as routes198 } from "./routes/mighty-metropolitan.js";
-import { altitude as routes199 } from "./routes/miles-of-isles.js";
-import { altitude as routes200 } from "./routes/molten-momentum.js";
-import { altitude as routes201 } from "./routes/montmartre-mixer.js";
-import { altitude as routes202 } from "./routes/mountain-8.js";
-import { altitude as routes203 } from "./routes/mountain-mash.js";
-import { altitude as routes204 } from "./routes/mountain-mash-run.js";
-import { altitude as routes205 } from "./routes/mountain-route.js";
-import { altitude as routes206 } from "./routes/muir-and-the-mountain.js";
-import { altitude as routes207 } from "./routes/navig8.js";
-import { altitude as routes208 } from "./routes/neokyo-all-nighter.js";
-import { altitude as routes209 } from "./routes/neokyo-crit-course.js";
-import { altitude as routes210 } from "./routes/neon-after-party.js";
-import { altitude as routes211 } from "./routes/neon-flats.js";
-import { altitude as routes212 } from "./routes/neon-shore-loop.js";
-import { altitude as routes213 } from "./routes/new-york-kom-after-party.js";
-import { altitude as routes214 } from "./routes/no-sleep-till-brooklyn.js";
-import { altitude as routes215 } from "./routes/ocean-blvd.js";
-import { altitude as routes216 } from "./routes/ocean-lava-cliffside-loop.js";
-import { altitude as routes217 } from "./routes/oh-hill-no.js";
-import { altitude as routes218 } from "./routes/oh-hill-no-run.js";
-import { altitude as routes219 } from "./routes/one-ride-to-rule-them-all.js";
-import { altitude as routes220 } from "./routes/out-and-back-again.js";
-import { altitude as routes221 } from "./routes/outer-scotland.js";
-import { altitude as routes222 } from "./routes/pacific-pursuit.js";
-import { altitude as routes223 } from "./routes/paris-pacer.js";
-import { altitude as routes224 } from "./routes/paris-toujours.js";
-import { altitude as routes225 } from "./routes/park-perimeter-loop.js";
-import { altitude as routes226 } from "./routes/park-perimeter-rev.js";
-import { altitude as routes227 } from "./routes/park-to-peak.js";
-import { altitude as routes228 } from "./routes/peak-performance.js";
-import { altitude as routes229 } from "./routes/peaky-pave.js";
-import { altitude as routes230 } from "./routes/petit-boucle.js";
-import { altitude as routes231 } from "./routes/petite-douleur.js";
-import { altitude as routes232 } from "./routes/power-punches.js";
-import { altitude as routes233 } from "./routes/power-to-the-tower.js";
-import { altitude as routes234 } from "./routes/prospect-park-loop.js";
-import { altitude as routes235 } from "./routes/prospect-park-loop-run.js";
-import { altitude as routes236 } from "./routes/quatch-quest.js";
-import { altitude as routes237 } from "./routes/queens-highway.js";
-import { altitude as routes238 } from "./routes/queens-highway-after-party.js";
-import { altitude as routes239 } from "./routes/queens-highway-run.js";
-import { altitude as routes240 } from "./routes/radio-rendezvous.js";
-import { altitude as routes241 } from "./routes/railways-and-rooftops.js";
-import { altitude as routes242 } from "./routes/red-zone-repeats.js";
-import { altitude as routes243 } from "./routes/repack-rush.js";
-import { altitude as routes244 } from "./routes/rgv.js";
-import { altitude as routes245 } from "./routes/richmond-loop-around.js";
-import { altitude as routes246 } from "./routes/richmond-rollercoaster.js";
-import { altitude as routes247 } from "./routes/richmond-uci-rev.js";
-import { altitude as routes248 } from "./routes/rising-empire.js";
-import { altitude as routes249 } from "./routes/road-to-ruins.js";
-import { altitude as routes250 } from "./routes/road-to-ruins-rev.js";
-import { altitude as routes251 } from "./routes/road-to-sky.js";
-import { altitude as routes252 } from "./routes/road-to-sky-run.js";
-import { altitude as routes253 } from "./routes/rolling-highlands.js";
-import { altitude as routes254 } from "./routes/rooftop-rendezvous.js";
-import { altitude as routes255 } from "./routes/roule-ma-poule.js";
-import { altitude as routes256 } from "./routes/royal-pump-room-8.js";
-import { altitude as routes257 } from "./routes/rues-in-rythme.js";
-import { altitude as routes258 } from "./routes/sacre-bleu.js";
-import { altitude as routes259 } from "./routes/sacre-trois.js";
-import { altitude as routes260 } from "./routes/sand-and-sequoias.js";
-import { altitude as routes261 } from "./routes/scotland-after-party.js";
-import { altitude as routes262 } from "./routes/scotland-smash.js";
-import { altitude as routes263 } from "./routes/sea-to-tree.js";
-import { altitude as routes264 } from "./routes/seafoam-circuit.js";
-import { altitude as routes265 } from "./routes/seafoam-scamper.js";
-import { altitude as routes266 } from "./routes/seaside-sprint.js";
-import { altitude as routes267 } from "./routes/seaside-sprint-run.js";
-import { altitude as routes268 } from "./routes/serpentine-8.js";
-import { altitude as routes269 } from "./routes/shisa-shakedown.js";
-import { altitude as routes270 } from "./routes/shorelines-and-summits.js";
-import { altitude as routes271 } from "./routes/sleepless-city.js";
-import { altitude as routes272 } from "./routes/snowman.js";
-import { altitude as routes273 } from "./routes/southern-coast-cruise.js";
-import { altitude as routes274 } from "./routes/spinfinity.js";
-import { altitude as routes275 } from "./routes/spinfinity-ultra.js";
-import { altitude as routes276 } from "./routes/spiral-into-the-volcano.js";
-import { altitude as routes277 } from "./routes/spiral-summit.js";
-import { altitude as routes278 } from "./routes/spirit-forest.js";
-import { altitude as routes279 } from "./routes/splash-and-dash.js";
-import { altitude as routes280 } from "./routes/sprinters-playground.js";
-import { altitude as routes281 } from "./routes/stay-puft-pursuit.js";
-import { altitude as routes282 } from "./routes/sugar-cookie.js";
-import { altitude as routes283 } from "./routes/sukis-playground.js";
-import { altitude as routes284 } from "./routes/surrey-hills.js";
-import { altitude as routes285 } from "./routes/tair-dringfa-fechan.js";
-import { altitude as routes286 } from "./routes/temple-trek.js";
-import { altitude as routes287 } from "./routes/temple-trek-run.js";
-import { altitude as routes288 } from "./routes/temples-and-towers.js";
-import { altitude as routes289 } from "./routes/tempus-fugit.js";
-import { altitude as routes290 } from "./routes/thats-amore.js";
-import { altitude as routes291 } from "./routes/the-6-train.js";
-import { altitude as routes292 } from "./routes/the-6-train-rev.js";
-import { altitude as routes293 } from "./routes/the-big-ring.js";
-import { altitude as routes294 } from "./routes/the-classic.js";
-import { altitude as routes295 } from "./routes/the-classic-run.js";
-import { altitude as routes296 } from "./routes/the-double-borough.js";
-import { altitude as routes297 } from "./routes/the-epiloch.js";
-import { altitude as routes298 } from "./routes/the-fan-flats.js";
-import { altitude as routes299 } from "./routes/the-greenway.js";
-import { altitude as routes300 } from "./routes/the-highline.js";
-import { altitude as routes301 } from "./routes/the-highline-rev.js";
-import { altitude as routes302 } from "./routes/the-london-pretzel.js";
-import { altitude as routes303 } from "./routes/the-magnificent-8.js";
-import { altitude as routes304 } from "./routes/the-mega-pretzel.js";
-import { altitude as routes305 } from "./routes/the-muckle-yin.js";
-import { altitude as routes306 } from "./routes/the-pretzel.js";
-import { altitude as routes307 } from "./routes/the-prl-half.js";
-import { altitude as routes308 } from "./routes/the-uber-pretzel.js";
-import { altitude as routes309 } from "./routes/the-watopia-150.js";
-import { altitude as routes310 } from "./routes/three-little-sisters.js";
-import { altitude as routes311 } from "./routes/three-musketeers.js";
-import { altitude as routes312 } from "./routes/three-sisters.js";
-import { altitude as routes313 } from "./routes/three-sisters-rev.js";
-import { altitude as routes314 } from "./routes/three-step-sisters.js";
-import { altitude as routes315 } from "./routes/three-village-loop.js";
-import { altitude as routes316 } from "./routes/tick-tock.js";
-import { altitude as routes317 } from "./routes/tides-and-temples.js";
-import { altitude as routes318 } from "./routes/time-trial.js";
-import { altitude as routes319 } from "./routes/times-square-circuit.js";
-import { altitude as routes320 } from "./routes/times-square-circuit-run.js";
-import { altitude as routes321 } from "./routes/tire-bouchon.js";
-import { altitude as routes322 } from "./routes/titans-run.js";
-import { altitude as routes323 } from "./routes/toefield-tornado.js";
-import { altitude as routes324 } from "./routes/toefield-tornado-run.js";
-import { altitude as routes325 } from "./routes/tour-of-fire-and-ice.js";
-import { altitude as routes326 } from "./routes/tour-of-tewit-well.js";
-import { altitude as routes327 } from "./routes/triple-flat-loops.js";
-import { altitude as routes328 } from "./routes/triple-twist.js";
-import { altitude as routes329 } from "./routes/tropic-rush.js";
-import { altitude as routes330 } from "./routes/turf-n-surf.js";
-import { altitude as routes331 } from "./routes/twilight-crit.js";
-import { altitude as routes332 } from "./routes/twilight-harbor.js";
-import { altitude as routes333 } from "./routes/two-bridges-loop.js";
-import { altitude as routes334 } from "./routes/two-bridges-loop-run.js";
-import { altitude as routes335 } from "./routes/two-village-loop.js";
-import { altitude as routes336 } from "./routes/urumaze.js";
-import { altitude as routes337 } from "./routes/valley-to-mountaintop.js";
-import { altitude as routes338 } from "./routes/ven-10.js";
-import { altitude as routes339 } from "./routes/ven-10-run.js";
-import { altitude as routes340 } from "./routes/ven-top.js";
-import { altitude as routes341 } from "./routes/volcano-circuit.js";
-import { altitude as routes342 } from "./routes/volcano-circuit-ccw.js";
-import { altitude as routes343 } from "./routes/volcano-circuit-ccw-run.js";
-import { altitude as routes344 } from "./routes/volcano-circuit-run.js";
-import { altitude as routes345 } from "./routes/volcano-climb.js";
-import { altitude as routes346 } from "./routes/volcano-climb-after-party.js";
-import { altitude as routes347 } from "./routes/volcano-flat.js";
-import { altitude as routes348 } from "./routes/volcano-flat-rev.js";
-import { altitude as routes349 } from "./routes/volcano-flat-run.js";
-import { altitude as routes350 } from "./routes/waisted-8.js";
-import { altitude as routes351 } from "./routes/wandering-flats.js";
-import { altitude as routes352 } from "./routes/watopias-waistband.js";
-import { altitude as routes353 } from "./routes/watt-goes-up-must-come-down.js";
-import { altitude as routes354 } from "./routes/watts-of-the-wild.js";
-import { altitude as routes355 } from "./routes/watts-the-limit.js";
-import { altitude as routes356 } from "./routes/wbr-climbing-series.js";
-import { altitude as routes357 } from "./routes/what-yumezi-were-lost.js";
-import { altitude as routes358 } from "./routes/whole-lotta-lava.js";
-import { altitude as routes359 } from "./routes/whole-lotta-lava-run.js";
-import { altitude as routes360 } from "./routes/yorkshire-double-loop.js";
-import { altitude as routes361 } from "./routes/yumezi-grit.js";
-import { altitude as routes362 } from "./routes/zg25-climb-champs.js";
-import { altitude as routes363 } from "./routes/zg25-queen.js";
-import { altitude as routes364 } from "./routes/zwift-games-2024-epic.js";
+import { altitude as routes121 } from "./routes/hilltop-hustle.js";
+import { altitude as routes122 } from "./routes/hilltop-hustle-run.js";
+import { altitude as routes123 } from "./routes/hilly-route.js";
+import { altitude as routes124 } from "./routes/hilly-route-rev.js";
+import { altitude as routes125 } from "./routes/hilly-route-rev-run.js";
+import { altitude as routes126 } from "./routes/hot-laps.js";
+import { altitude as routes127 } from "./routes/hudson-hustle.js";
+import { altitude as routes128 } from "./routes/innsbruck-kom-after-party.js";
+import { altitude as routes129 } from "./routes/innsbruckring.js";
+import { altitude as routes130 } from "./routes/island-hopper.js";
+import { altitude as routes131 } from "./routes/island-interlude.js";
+import { altitude as routes132 } from "./routes/island-outskirts.js";
+import { altitude as routes133 } from "./routes/issendorf-express.js";
+import { altitude as routes134 } from "./routes/italian-villas-circuit.js";
+import { altitude as routes135 } from "./routes/its-a-bit-sgurry.js";
+import { altitude as routes136 } from "./routes/its-really-sgurry.js";
+import { altitude as routes137 } from "./routes/itza-climb-finish.js";
+import { altitude as routes138 } from "./routes/itza-party.js";
+import { altitude as routes139 } from "./routes/jarvis-seaside-sprint.js";
+import { altitude as routes140 } from "./routes/jons-route.js";
+import { altitude as routes141 } from "./routes/jungle-circuit.js";
+import { altitude as routes142 } from "./routes/jungle-circuit-rev.js";
+import { altitude as routes143 } from "./routes/jungle-circuit-reverse-run.js";
+import { altitude as routes144 } from "./routes/jungle-circuit-run.js";
+import { altitude as routes145 } from "./routes/jurassic-coast.js";
+import { altitude as routes146 } from "./routes/kappa-quest.js";
+import { altitude as routes147 } from "./routes/kappa-quest-reverse.js";
+import { altitude as routes148 } from "./routes/kaze-kicker.js";
+import { altitude as routes149 } from "./routes/keith-hill-after-party.js";
+import { altitude as routes150 } from "./routes/knickerbocker.js";
+import { altitude as routes151 } from "./routes/knickerbocker-reverse.js";
+import { altitude as routes152 } from "./routes/knights-of-the-roundabout.js";
+import { altitude as routes153 } from "./routes/la-boucle.js";
+import { altitude as routes154 } from "./routes/la-reine.js";
+import { altitude as routes155 } from "./routes/lady-liberty.js";
+import { altitude as routes156 } from "./routes/laguardia-after-party.js";
+import { altitude as routes157 } from "./routes/laguardia-loop.js";
+import { altitude as routes158 } from "./routes/laguardia-loop-reverse.js";
+import { altitude as routes159 } from "./routes/laps-camera-traction.js";
+import { altitude as routes160 } from "./routes/lava-legs.js";
+import { altitude as routes161 } from "./routes/legends-and-lava.js";
+import { altitude as routes162 } from "./routes/leith-hill-after-party.js";
+import { altitude as routes163 } from "./routes/libby-hill-after-party.js";
+import { altitude as routes164 } from "./routes/lightning-lap-run.js";
+import { altitude as routes165 } from "./routes/loch-loop.js";
+import { altitude as routes166 } from "./routes/loch-loop-run.js";
+import { altitude as routes167 } from "./routes/london-8.js";
+import { altitude as routes168 } from "./routes/london-8-rev.js";
+import { altitude as routes169 } from "./routes/london-calling.js";
+import { altitude as routes170 } from "./routes/london-classique.js";
+import { altitude as routes171 } from "./routes/london-flat.js";
+import { altitude as routes172 } from "./routes/london-loop.js";
+import { altitude as routes173 } from "./routes/london-loop-rev.js";
+import { altitude as routes174 } from "./routes/london-the-prl-full.js";
+import { altitude as routes175 } from "./routes/london-triple-loops.js";
+import { altitude as routes176 } from "./routes/london-uprising.js";
+import { altitude as routes177 } from "./routes/loop-de-loop.js";
+import { altitude as routes178 } from "./routes/loop-de-loop-de-loop.js";
+import { altitude as routes179 } from "./routes/loop-de-loop-run.js";
+import { altitude as routes180 } from "./routes/loopin-lava.js";
+import { altitude as routes181 } from "./routes/loopipelago.js";
+import { altitude as routes182 } from "./routes/lutece-express.js";
+import { altitude as routes183 } from "./routes/lutece-express-run.js";
+import { altitude as routes184 } from "./routes/lutscher.js";
+import { altitude as routes185 } from "./routes/lutscher-ccw.js";
+import { altitude as routes186 } from "./routes/macaron.js";
+import { altitude as routes187 } from "./routes/makuri-40.js";
+import { altitude as routes188 } from "./routes/makuri-madness.js";
+import { altitude as routes189 } from "./routes/makuri-pretzel.js";
+import { altitude as routes190 } from "./routes/may-field.js";
+import { altitude as routes191 } from "./routes/mayan-8.js";
+import { altitude as routes192 } from "./routes/mayan-bridge-loop.js";
+import { altitude as routes193 } from "./routes/mayan-mash.js";
+import { altitude as routes194 } from "./routes/mayan-san-remo.js";
+import { altitude as routes195 } from "./routes/mech-isle-loop.js";
+import { altitude as routes196 } from "./routes/mech-isle-loop-run.js";
+import { altitude as routes197 } from "./routes/mech-isle-mayhem.js";
+import { altitude as routes198 } from "./routes/medio-fondo.js";
+import { altitude as routes199 } from "./routes/mighty-metropolitan.js";
+import { altitude as routes200 } from "./routes/miles-of-isles.js";
+import { altitude as routes201 } from "./routes/molten-momentum.js";
+import { altitude as routes202 } from "./routes/montmartre-mixer.js";
+import { altitude as routes203 } from "./routes/mountain-8.js";
+import { altitude as routes204 } from "./routes/mountain-mash.js";
+import { altitude as routes205 } from "./routes/mountain-mash-run.js";
+import { altitude as routes206 } from "./routes/mountain-route.js";
+import { altitude as routes207 } from "./routes/muir-and-the-mountain.js";
+import { altitude as routes208 } from "./routes/navig8.js";
+import { altitude as routes209 } from "./routes/neokyo-all-nighter.js";
+import { altitude as routes210 } from "./routes/neokyo-crit-course.js";
+import { altitude as routes211 } from "./routes/neon-after-party.js";
+import { altitude as routes212 } from "./routes/neon-flats.js";
+import { altitude as routes213 } from "./routes/neon-shore-loop.js";
+import { altitude as routes214 } from "./routes/new-york-kom-after-party.js";
+import { altitude as routes215 } from "./routes/no-sleep-till-brooklyn.js";
+import { altitude as routes216 } from "./routes/ocean-blvd.js";
+import { altitude as routes217 } from "./routes/ocean-lava-cliffside-loop.js";
+import { altitude as routes218 } from "./routes/oh-hill-no.js";
+import { altitude as routes219 } from "./routes/oh-hill-no-run.js";
+import { altitude as routes220 } from "./routes/one-ride-to-rule-them-all.js";
+import { altitude as routes221 } from "./routes/out-and-back-again.js";
+import { altitude as routes222 } from "./routes/outer-scotland.js";
+import { altitude as routes223 } from "./routes/pacific-pursuit.js";
+import { altitude as routes224 } from "./routes/paris-pacer.js";
+import { altitude as routes225 } from "./routes/paris-toujours.js";
+import { altitude as routes226 } from "./routes/park-perimeter-loop.js";
+import { altitude as routes227 } from "./routes/park-perimeter-rev.js";
+import { altitude as routes228 } from "./routes/park-to-peak.js";
+import { altitude as routes229 } from "./routes/peak-performance.js";
+import { altitude as routes230 } from "./routes/peaky-pave.js";
+import { altitude as routes231 } from "./routes/petit-boucle.js";
+import { altitude as routes232 } from "./routes/petite-douleur.js";
+import { altitude as routes233 } from "./routes/power-punches.js";
+import { altitude as routes234 } from "./routes/power-to-the-tower.js";
+import { altitude as routes235 } from "./routes/prospect-park-loop.js";
+import { altitude as routes236 } from "./routes/prospect-park-loop-run.js";
+import { altitude as routes237 } from "./routes/quatch-quest.js";
+import { altitude as routes238 } from "./routes/queens-highway.js";
+import { altitude as routes239 } from "./routes/queens-highway-after-party.js";
+import { altitude as routes240 } from "./routes/queens-highway-run.js";
+import { altitude as routes241 } from "./routes/radio-rendezvous.js";
+import { altitude as routes242 } from "./routes/railways-and-rooftops.js";
+import { altitude as routes243 } from "./routes/red-zone-repeats.js";
+import { altitude as routes244 } from "./routes/repack-rush.js";
+import { altitude as routes245 } from "./routes/rgv.js";
+import { altitude as routes246 } from "./routes/richmond-loop-around.js";
+import { altitude as routes247 } from "./routes/richmond-rollercoaster.js";
+import { altitude as routes248 } from "./routes/richmond-uci-rev.js";
+import { altitude as routes249 } from "./routes/rising-empire.js";
+import { altitude as routes250 } from "./routes/road-to-ruins.js";
+import { altitude as routes251 } from "./routes/road-to-ruins-rev.js";
+import { altitude as routes252 } from "./routes/road-to-sky.js";
+import { altitude as routes253 } from "./routes/road-to-sky-run.js";
+import { altitude as routes254 } from "./routes/rolling-highlands.js";
+import { altitude as routes255 } from "./routes/rooftop-rendezvous.js";
+import { altitude as routes256 } from "./routes/roule-ma-poule.js";
+import { altitude as routes257 } from "./routes/royal-pump-room-8.js";
+import { altitude as routes258 } from "./routes/rues-in-rythme.js";
+import { altitude as routes259 } from "./routes/sacre-bleu.js";
+import { altitude as routes260 } from "./routes/sacre-trois.js";
+import { altitude as routes261 } from "./routes/sand-and-sequoias.js";
+import { altitude as routes262 } from "./routes/scotland-after-party.js";
+import { altitude as routes263 } from "./routes/scotland-smash.js";
+import { altitude as routes264 } from "./routes/sea-to-tree.js";
+import { altitude as routes265 } from "./routes/seafoam-circuit.js";
+import { altitude as routes266 } from "./routes/seafoam-scamper.js";
+import { altitude as routes267 } from "./routes/seaside-sprint.js";
+import { altitude as routes268 } from "./routes/seaside-sprint-run.js";
+import { altitude as routes269 } from "./routes/serpentine-8.js";
+import { altitude as routes270 } from "./routes/shisa-shakedown.js";
+import { altitude as routes271 } from "./routes/shorelines-and-summits.js";
+import { altitude as routes272 } from "./routes/sleepless-city.js";
+import { altitude as routes273 } from "./routes/snowman.js";
+import { altitude as routes274 } from "./routes/southern-coast-cruise.js";
+import { altitude as routes275 } from "./routes/spinfinity.js";
+import { altitude as routes276 } from "./routes/spinfinity-ultra.js";
+import { altitude as routes277 } from "./routes/spiral-into-the-volcano.js";
+import { altitude as routes278 } from "./routes/spiral-summit.js";
+import { altitude as routes279 } from "./routes/spirit-forest.js";
+import { altitude as routes280 } from "./routes/splash-and-dash.js";
+import { altitude as routes281 } from "./routes/sprinters-playground.js";
+import { altitude as routes282 } from "./routes/stay-puft-pursuit.js";
+import { altitude as routes283 } from "./routes/sugar-cookie.js";
+import { altitude as routes284 } from "./routes/sukis-playground.js";
+import { altitude as routes285 } from "./routes/surrey-hills.js";
+import { altitude as routes286 } from "./routes/tair-dringfa-fechan.js";
+import { altitude as routes287 } from "./routes/temple-trek.js";
+import { altitude as routes288 } from "./routes/temple-trek-run.js";
+import { altitude as routes289 } from "./routes/temples-and-towers.js";
+import { altitude as routes290 } from "./routes/tempus-fugit.js";
+import { altitude as routes291 } from "./routes/thats-amore.js";
+import { altitude as routes292 } from "./routes/the-6-train.js";
+import { altitude as routes293 } from "./routes/the-6-train-rev.js";
+import { altitude as routes294 } from "./routes/the-big-ring.js";
+import { altitude as routes295 } from "./routes/the-classic.js";
+import { altitude as routes296 } from "./routes/the-classic-run.js";
+import { altitude as routes297 } from "./routes/the-double-borough.js";
+import { altitude as routes298 } from "./routes/the-epiloch.js";
+import { altitude as routes299 } from "./routes/the-fan-flats.js";
+import { altitude as routes300 } from "./routes/the-greenway.js";
+import { altitude as routes301 } from "./routes/the-highline.js";
+import { altitude as routes302 } from "./routes/the-highline-rev.js";
+import { altitude as routes303 } from "./routes/the-london-pretzel.js";
+import { altitude as routes304 } from "./routes/the-magnificent-8.js";
+import { altitude as routes305 } from "./routes/the-mega-pretzel.js";
+import { altitude as routes306 } from "./routes/the-muckle-yin.js";
+import { altitude as routes307 } from "./routes/the-pretzel.js";
+import { altitude as routes308 } from "./routes/the-prl-half.js";
+import { altitude as routes309 } from "./routes/the-uber-pretzel.js";
+import { altitude as routes310 } from "./routes/the-watopia-150.js";
+import { altitude as routes311 } from "./routes/three-little-sisters.js";
+import { altitude as routes312 } from "./routes/three-musketeers.js";
+import { altitude as routes313 } from "./routes/three-sisters.js";
+import { altitude as routes314 } from "./routes/three-sisters-rev.js";
+import { altitude as routes315 } from "./routes/three-step-sisters.js";
+import { altitude as routes316 } from "./routes/three-village-loop.js";
+import { altitude as routes317 } from "./routes/tick-tock.js";
+import { altitude as routes318 } from "./routes/tides-and-temples.js";
+import { altitude as routes319 } from "./routes/time-trial.js";
+import { altitude as routes320 } from "./routes/times-square-circuit.js";
+import { altitude as routes321 } from "./routes/times-square-circuit-run.js";
+import { altitude as routes322 } from "./routes/tire-bouchon.js";
+import { altitude as routes323 } from "./routes/titans-run.js";
+import { altitude as routes324 } from "./routes/toefield-tornado.js";
+import { altitude as routes325 } from "./routes/toefield-tornado-run.js";
+import { altitude as routes326 } from "./routes/tour-of-fire-and-ice.js";
+import { altitude as routes327 } from "./routes/tour-of-tewit-well.js";
+import { altitude as routes328 } from "./routes/triple-flat-loops.js";
+import { altitude as routes329 } from "./routes/triple-twist.js";
+import { altitude as routes330 } from "./routes/tropic-rush.js";
+import { altitude as routes331 } from "./routes/turf-n-surf.js";
+import { altitude as routes332 } from "./routes/twilight-crit.js";
+import { altitude as routes333 } from "./routes/twilight-harbor.js";
+import { altitude as routes334 } from "./routes/two-bridges-loop.js";
+import { altitude as routes335 } from "./routes/two-bridges-loop-run.js";
+import { altitude as routes336 } from "./routes/two-village-loop.js";
+import { altitude as routes337 } from "./routes/urumaze.js";
+import { altitude as routes338 } from "./routes/valley-to-mountaintop.js";
+import { altitude as routes339 } from "./routes/ven-10.js";
+import { altitude as routes340 } from "./routes/ven-10-run.js";
+import { altitude as routes341 } from "./routes/ven-top.js";
+import { altitude as routes342 } from "./routes/volcano-circuit.js";
+import { altitude as routes343 } from "./routes/volcano-circuit-ccw.js";
+import { altitude as routes344 } from "./routes/volcano-circuit-ccw-run.js";
+import { altitude as routes345 } from "./routes/volcano-circuit-run.js";
+import { altitude as routes346 } from "./routes/volcano-climb.js";
+import { altitude as routes347 } from "./routes/volcano-climb-after-party.js";
+import { altitude as routes348 } from "./routes/volcano-flat.js";
+import { altitude as routes349 } from "./routes/volcano-flat-rev.js";
+import { altitude as routes350 } from "./routes/volcano-flat-run.js";
+import { altitude as routes351 } from "./routes/waisted-8.js";
+import { altitude as routes352 } from "./routes/wandering-flats.js";
+import { altitude as routes353 } from "./routes/watopias-waistband.js";
+import { altitude as routes354 } from "./routes/watt-goes-up-must-come-down.js";
+import { altitude as routes355 } from "./routes/watts-of-the-wild.js";
+import { altitude as routes356 } from "./routes/watts-the-limit.js";
+import { altitude as routes357 } from "./routes/wbr-climbing-series.js";
+import { altitude as routes358 } from "./routes/what-yumezi-were-lost.js";
+import { altitude as routes359 } from "./routes/whole-lotta-lava.js";
+import { altitude as routes360 } from "./routes/whole-lotta-lava-run.js";
+import { altitude as routes361 } from "./routes/yorkshire-double-loop.js";
+import { altitude as routes362 } from "./routes/yumezi-grit.js";
+import { altitude as routes363 } from "./routes/zg25-climb-champs.js";
+import { altitude as routes364 } from "./routes/zg25-queen.js";
+import { altitude as routes365 } from "./routes/zwift-games-2024-epic.js";
 export const routes: Readonly<
   Record<string, StreamData["altitude"] | undefined>
 > = {
@@ -488,250 +489,251 @@ export const routes: Readonly<
   "harrogate-circuit-rev": routes118,
   "heart-of-montmartre": routes119,
   "hell-of-the-north": routes120,
-  "hilltop-hustle-run": routes121,
-  "hilly-route": routes122,
-  "hilly-route-rev": routes123,
-  "hilly-route-rev-run": routes124,
-  "hot-laps": routes125,
-  "hudson-hustle": routes126,
-  "innsbruck-kom-after-party": routes127,
-  innsbruckring: routes128,
-  "island-hopper": routes129,
-  "island-interlude": routes130,
-  "island-outskirts": routes131,
-  "issendorf-express": routes132,
-  "italian-villas-circuit": routes133,
-  "its-a-bit-sgurry": routes134,
-  "its-really-sgurry": routes135,
-  "itza-climb-finish": routes136,
-  "itza-party": routes137,
-  "jarvis-seaside-sprint": routes138,
-  "jons-route": routes139,
-  "jungle-circuit": routes140,
-  "jungle-circuit-rev": routes141,
-  "jungle-circuit-reverse-run": routes142,
-  "jungle-circuit-run": routes143,
-  "jurassic-coast": routes144,
-  "kappa-quest": routes145,
-  "kappa-quest-reverse": routes146,
-  "kaze-kicker": routes147,
-  "keith-hill-after-party": routes148,
-  knickerbocker: routes149,
-  "knickerbocker-reverse": routes150,
-  "knights-of-the-roundabout": routes151,
-  "la-boucle": routes152,
-  "la-reine": routes153,
-  "lady-liberty": routes154,
-  "laguardia-after-party": routes155,
-  "laguardia-loop": routes156,
-  "laguardia-loop-reverse": routes157,
-  "laps-camera-traction": routes158,
-  "lava-legs": routes159,
-  "legends-and-lava": routes160,
-  "leith-hill-after-party": routes161,
-  "libby-hill-after-party": routes162,
-  "lightning-lap-run": routes163,
-  "loch-loop": routes164,
-  "loch-loop-run": routes165,
-  "london-8": routes166,
-  "london-8-rev": routes167,
-  "london-calling": routes168,
-  "london-classique": routes169,
-  "london-flat": routes170,
-  "london-loop": routes171,
-  "london-loop-rev": routes172,
-  "london-the-prl-full": routes173,
-  "london-triple-loops": routes174,
-  "london-uprising": routes175,
-  "loop-de-loop": routes176,
-  "loop-de-loop-de-loop": routes177,
-  "loop-de-loop-run": routes178,
-  "loopin-lava": routes179,
-  loopipelago: routes180,
-  "lutece-express": routes181,
-  "lutece-express-run": routes182,
-  lutscher: routes183,
-  "lutscher-ccw": routes184,
-  macaron: routes185,
-  "makuri-40": routes186,
-  "makuri-madness": routes187,
-  "makuri-pretzel": routes188,
-  "may-field": routes189,
-  "mayan-8": routes190,
-  "mayan-bridge-loop": routes191,
-  "mayan-mash": routes192,
-  "mayan-san-remo": routes193,
-  "mech-isle-loop": routes194,
-  "mech-isle-loop-run": routes195,
-  "mech-isle-mayhem": routes196,
-  "medio-fondo": routes197,
-  "mighty-metropolitan": routes198,
-  "miles-of-isles": routes199,
-  "molten-momentum": routes200,
-  "montmartre-mixer": routes201,
-  "mountain-8": routes202,
-  "mountain-mash": routes203,
-  "mountain-mash-run": routes204,
-  "mountain-route": routes205,
-  "muir-and-the-mountain": routes206,
-  navig8: routes207,
-  "neokyo-all-nighter": routes208,
-  "neokyo-crit-course": routes209,
-  "neon-after-party": routes210,
-  "neon-flats": routes211,
-  "neon-shore-loop": routes212,
-  "new-york-kom-after-party": routes213,
-  "no-sleep-till-brooklyn": routes214,
-  "ocean-blvd": routes215,
-  "ocean-lava-cliffside-loop": routes216,
-  "oh-hill-no": routes217,
-  "oh-hill-no-run": routes218,
-  "one-ride-to-rule-them-all": routes219,
-  "out-and-back-again": routes220,
-  "outer-scotland": routes221,
-  "pacific-pursuit": routes222,
-  "paris-pacer": routes223,
-  "paris-toujours": routes224,
-  "park-perimeter-loop": routes225,
-  "park-perimeter-rev": routes226,
-  "park-to-peak": routes227,
-  "peak-performance": routes228,
-  "peaky-pave": routes229,
-  "petit-boucle": routes230,
-  "petite-douleur": routes231,
-  "power-punches": routes232,
-  "power-to-the-tower": routes233,
-  "prospect-park-loop": routes234,
-  "prospect-park-loop-run": routes235,
-  "quatch-quest": routes236,
-  "queens-highway": routes237,
-  "queens-highway-after-party": routes238,
-  "queens-highway-run": routes239,
-  "radio-rendezvous": routes240,
-  "railways-and-rooftops": routes241,
-  "red-zone-repeats": routes242,
-  "repack-rush": routes243,
-  rgv: routes244,
-  "richmond-loop-around": routes245,
-  "richmond-rollercoaster": routes246,
-  "richmond-uci-rev": routes247,
-  "rising-empire": routes248,
-  "road-to-ruins": routes249,
-  "road-to-ruins-rev": routes250,
-  "road-to-sky": routes251,
-  "road-to-sky-run": routes252,
-  "rolling-highlands": routes253,
-  "rooftop-rendezvous": routes254,
-  "roule-ma-poule": routes255,
-  "royal-pump-room-8": routes256,
-  "rues-in-rythme": routes257,
-  "sacre-bleu": routes258,
-  "sacre-trois": routes259,
-  "sand-and-sequoias": routes260,
-  "scotland-after-party": routes261,
-  "scotland-smash": routes262,
-  "sea-to-tree": routes263,
-  "seafoam-circuit": routes264,
-  "seafoam-scamper": routes265,
-  "seaside-sprint": routes266,
-  "seaside-sprint-run": routes267,
-  "serpentine-8": routes268,
-  "shisa-shakedown": routes269,
-  "shorelines-and-summits": routes270,
-  "sleepless-city": routes271,
-  snowman: routes272,
-  "southern-coast-cruise": routes273,
-  spinfinity: routes274,
-  "spinfinity-ultra": routes275,
-  "spiral-into-the-volcano": routes276,
-  "spiral-summit": routes277,
-  "spirit-forest": routes278,
-  "splash-and-dash": routes279,
-  "sprinters-playground": routes280,
-  "stay-puft-pursuit": routes281,
-  "sugar-cookie": routes282,
-  "sukis-playground": routes283,
-  "surrey-hills": routes284,
-  "tair-dringfa-fechan": routes285,
-  "temple-trek": routes286,
-  "temple-trek-run": routes287,
-  "temples-and-towers": routes288,
-  "tempus-fugit": routes289,
-  "thats-amore": routes290,
-  "the-6-train": routes291,
-  "the-6-train-rev": routes292,
-  "the-big-ring": routes293,
-  "the-classic": routes294,
-  "the-classic-run": routes295,
-  "the-double-borough": routes296,
-  "the-epiloch": routes297,
-  "the-fan-flats": routes298,
-  "the-greenway": routes299,
-  "the-highline": routes300,
-  "the-highline-rev": routes301,
-  "the-london-pretzel": routes302,
-  "the-magnificent-8": routes303,
-  "the-mega-pretzel": routes304,
-  "the-muckle-yin": routes305,
-  "the-pretzel": routes306,
-  "the-prl-half": routes307,
-  "the-uber-pretzel": routes308,
-  "the-watopia-150": routes309,
-  "three-little-sisters": routes310,
-  "three-musketeers": routes311,
-  "three-sisters": routes312,
-  "three-sisters-rev": routes313,
-  "three-step-sisters": routes314,
-  "three-village-loop": routes315,
-  "tick-tock": routes316,
-  "tides-and-temples": routes317,
-  "time-trial": routes318,
-  "times-square-circuit": routes319,
-  "times-square-circuit-run": routes320,
-  "tire-bouchon": routes321,
-  "titans-run": routes322,
-  "toefield-tornado": routes323,
-  "toefield-tornado-run": routes324,
-  "tour-of-fire-and-ice": routes325,
-  "tour-of-tewit-well": routes326,
-  "triple-flat-loops": routes327,
-  "triple-twist": routes328,
-  "tropic-rush": routes329,
-  "turf-n-surf": routes330,
-  "twilight-crit": routes331,
-  "twilight-harbor": routes332,
-  "two-bridges-loop": routes333,
-  "two-bridges-loop-run": routes334,
-  "two-village-loop": routes335,
-  urumaze: routes336,
-  "valley-to-mountaintop": routes337,
-  "ven-10": routes338,
-  "ven-10-run": routes339,
-  "ven-top": routes340,
-  "volcano-circuit": routes341,
-  "volcano-circuit-ccw": routes342,
-  "volcano-circuit-ccw-run": routes343,
-  "volcano-circuit-run": routes344,
-  "volcano-climb": routes345,
-  "volcano-climb-after-party": routes346,
-  "volcano-flat": routes347,
-  "volcano-flat-rev": routes348,
-  "volcano-flat-run": routes349,
-  "waisted-8": routes350,
-  "wandering-flats": routes351,
-  "watopias-waistband": routes352,
-  "watt-goes-up-must-come-down": routes353,
-  "watts-of-the-wild": routes354,
-  "watts-the-limit": routes355,
-  "wbr-climbing-series": routes356,
-  "what-yumezi-were-lost": routes357,
-  "whole-lotta-lava": routes358,
-  "whole-lotta-lava-run": routes359,
-  "yorkshire-double-loop": routes360,
-  "yumezi-grit": routes361,
-  "zg25-climb-champs": routes362,
-  "zg25-queen": routes363,
-  "zwift-games-2024-epic": routes364,
+  "hilltop-hustle": routes121,
+  "hilltop-hustle-run": routes122,
+  "hilly-route": routes123,
+  "hilly-route-rev": routes124,
+  "hilly-route-rev-run": routes125,
+  "hot-laps": routes126,
+  "hudson-hustle": routes127,
+  "innsbruck-kom-after-party": routes128,
+  innsbruckring: routes129,
+  "island-hopper": routes130,
+  "island-interlude": routes131,
+  "island-outskirts": routes132,
+  "issendorf-express": routes133,
+  "italian-villas-circuit": routes134,
+  "its-a-bit-sgurry": routes135,
+  "its-really-sgurry": routes136,
+  "itza-climb-finish": routes137,
+  "itza-party": routes138,
+  "jarvis-seaside-sprint": routes139,
+  "jons-route": routes140,
+  "jungle-circuit": routes141,
+  "jungle-circuit-rev": routes142,
+  "jungle-circuit-reverse-run": routes143,
+  "jungle-circuit-run": routes144,
+  "jurassic-coast": routes145,
+  "kappa-quest": routes146,
+  "kappa-quest-reverse": routes147,
+  "kaze-kicker": routes148,
+  "keith-hill-after-party": routes149,
+  knickerbocker: routes150,
+  "knickerbocker-reverse": routes151,
+  "knights-of-the-roundabout": routes152,
+  "la-boucle": routes153,
+  "la-reine": routes154,
+  "lady-liberty": routes155,
+  "laguardia-after-party": routes156,
+  "laguardia-loop": routes157,
+  "laguardia-loop-reverse": routes158,
+  "laps-camera-traction": routes159,
+  "lava-legs": routes160,
+  "legends-and-lava": routes161,
+  "leith-hill-after-party": routes162,
+  "libby-hill-after-party": routes163,
+  "lightning-lap-run": routes164,
+  "loch-loop": routes165,
+  "loch-loop-run": routes166,
+  "london-8": routes167,
+  "london-8-rev": routes168,
+  "london-calling": routes169,
+  "london-classique": routes170,
+  "london-flat": routes171,
+  "london-loop": routes172,
+  "london-loop-rev": routes173,
+  "london-the-prl-full": routes174,
+  "london-triple-loops": routes175,
+  "london-uprising": routes176,
+  "loop-de-loop": routes177,
+  "loop-de-loop-de-loop": routes178,
+  "loop-de-loop-run": routes179,
+  "loopin-lava": routes180,
+  loopipelago: routes181,
+  "lutece-express": routes182,
+  "lutece-express-run": routes183,
+  lutscher: routes184,
+  "lutscher-ccw": routes185,
+  macaron: routes186,
+  "makuri-40": routes187,
+  "makuri-madness": routes188,
+  "makuri-pretzel": routes189,
+  "may-field": routes190,
+  "mayan-8": routes191,
+  "mayan-bridge-loop": routes192,
+  "mayan-mash": routes193,
+  "mayan-san-remo": routes194,
+  "mech-isle-loop": routes195,
+  "mech-isle-loop-run": routes196,
+  "mech-isle-mayhem": routes197,
+  "medio-fondo": routes198,
+  "mighty-metropolitan": routes199,
+  "miles-of-isles": routes200,
+  "molten-momentum": routes201,
+  "montmartre-mixer": routes202,
+  "mountain-8": routes203,
+  "mountain-mash": routes204,
+  "mountain-mash-run": routes205,
+  "mountain-route": routes206,
+  "muir-and-the-mountain": routes207,
+  navig8: routes208,
+  "neokyo-all-nighter": routes209,
+  "neokyo-crit-course": routes210,
+  "neon-after-party": routes211,
+  "neon-flats": routes212,
+  "neon-shore-loop": routes213,
+  "new-york-kom-after-party": routes214,
+  "no-sleep-till-brooklyn": routes215,
+  "ocean-blvd": routes216,
+  "ocean-lava-cliffside-loop": routes217,
+  "oh-hill-no": routes218,
+  "oh-hill-no-run": routes219,
+  "one-ride-to-rule-them-all": routes220,
+  "out-and-back-again": routes221,
+  "outer-scotland": routes222,
+  "pacific-pursuit": routes223,
+  "paris-pacer": routes224,
+  "paris-toujours": routes225,
+  "park-perimeter-loop": routes226,
+  "park-perimeter-rev": routes227,
+  "park-to-peak": routes228,
+  "peak-performance": routes229,
+  "peaky-pave": routes230,
+  "petit-boucle": routes231,
+  "petite-douleur": routes232,
+  "power-punches": routes233,
+  "power-to-the-tower": routes234,
+  "prospect-park-loop": routes235,
+  "prospect-park-loop-run": routes236,
+  "quatch-quest": routes237,
+  "queens-highway": routes238,
+  "queens-highway-after-party": routes239,
+  "queens-highway-run": routes240,
+  "radio-rendezvous": routes241,
+  "railways-and-rooftops": routes242,
+  "red-zone-repeats": routes243,
+  "repack-rush": routes244,
+  rgv: routes245,
+  "richmond-loop-around": routes246,
+  "richmond-rollercoaster": routes247,
+  "richmond-uci-rev": routes248,
+  "rising-empire": routes249,
+  "road-to-ruins": routes250,
+  "road-to-ruins-rev": routes251,
+  "road-to-sky": routes252,
+  "road-to-sky-run": routes253,
+  "rolling-highlands": routes254,
+  "rooftop-rendezvous": routes255,
+  "roule-ma-poule": routes256,
+  "royal-pump-room-8": routes257,
+  "rues-in-rythme": routes258,
+  "sacre-bleu": routes259,
+  "sacre-trois": routes260,
+  "sand-and-sequoias": routes261,
+  "scotland-after-party": routes262,
+  "scotland-smash": routes263,
+  "sea-to-tree": routes264,
+  "seafoam-circuit": routes265,
+  "seafoam-scamper": routes266,
+  "seaside-sprint": routes267,
+  "seaside-sprint-run": routes268,
+  "serpentine-8": routes269,
+  "shisa-shakedown": routes270,
+  "shorelines-and-summits": routes271,
+  "sleepless-city": routes272,
+  snowman: routes273,
+  "southern-coast-cruise": routes274,
+  spinfinity: routes275,
+  "spinfinity-ultra": routes276,
+  "spiral-into-the-volcano": routes277,
+  "spiral-summit": routes278,
+  "spirit-forest": routes279,
+  "splash-and-dash": routes280,
+  "sprinters-playground": routes281,
+  "stay-puft-pursuit": routes282,
+  "sugar-cookie": routes283,
+  "sukis-playground": routes284,
+  "surrey-hills": routes285,
+  "tair-dringfa-fechan": routes286,
+  "temple-trek": routes287,
+  "temple-trek-run": routes288,
+  "temples-and-towers": routes289,
+  "tempus-fugit": routes290,
+  "thats-amore": routes291,
+  "the-6-train": routes292,
+  "the-6-train-rev": routes293,
+  "the-big-ring": routes294,
+  "the-classic": routes295,
+  "the-classic-run": routes296,
+  "the-double-borough": routes297,
+  "the-epiloch": routes298,
+  "the-fan-flats": routes299,
+  "the-greenway": routes300,
+  "the-highline": routes301,
+  "the-highline-rev": routes302,
+  "the-london-pretzel": routes303,
+  "the-magnificent-8": routes304,
+  "the-mega-pretzel": routes305,
+  "the-muckle-yin": routes306,
+  "the-pretzel": routes307,
+  "the-prl-half": routes308,
+  "the-uber-pretzel": routes309,
+  "the-watopia-150": routes310,
+  "three-little-sisters": routes311,
+  "three-musketeers": routes312,
+  "three-sisters": routes313,
+  "three-sisters-rev": routes314,
+  "three-step-sisters": routes315,
+  "three-village-loop": routes316,
+  "tick-tock": routes317,
+  "tides-and-temples": routes318,
+  "time-trial": routes319,
+  "times-square-circuit": routes320,
+  "times-square-circuit-run": routes321,
+  "tire-bouchon": routes322,
+  "titans-run": routes323,
+  "toefield-tornado": routes324,
+  "toefield-tornado-run": routes325,
+  "tour-of-fire-and-ice": routes326,
+  "tour-of-tewit-well": routes327,
+  "triple-flat-loops": routes328,
+  "triple-twist": routes329,
+  "tropic-rush": routes330,
+  "turf-n-surf": routes331,
+  "twilight-crit": routes332,
+  "twilight-harbor": routes333,
+  "two-bridges-loop": routes334,
+  "two-bridges-loop-run": routes335,
+  "two-village-loop": routes336,
+  urumaze: routes337,
+  "valley-to-mountaintop": routes338,
+  "ven-10": routes339,
+  "ven-10-run": routes340,
+  "ven-top": routes341,
+  "volcano-circuit": routes342,
+  "volcano-circuit-ccw": routes343,
+  "volcano-circuit-ccw-run": routes344,
+  "volcano-circuit-run": routes345,
+  "volcano-climb": routes346,
+  "volcano-climb-after-party": routes347,
+  "volcano-flat": routes348,
+  "volcano-flat-rev": routes349,
+  "volcano-flat-run": routes350,
+  "waisted-8": routes351,
+  "wandering-flats": routes352,
+  "watopias-waistband": routes353,
+  "watt-goes-up-must-come-down": routes354,
+  "watts-of-the-wild": routes355,
+  "watts-the-limit": routes356,
+  "wbr-climbing-series": routes357,
+  "what-yumezi-were-lost": routes358,
+  "whole-lotta-lava": routes359,
+  "whole-lotta-lava-run": routes360,
+  "yorkshire-double-loop": routes361,
+  "yumezi-grit": routes362,
+  "zg25-climb-champs": routes363,
+  "zg25-queen": routes364,
+  "zwift-games-2024-epic": routes365,
 };
 import { altitude as segments0 } from "./segments/23rd-st.js";
 import { altitude as segments1 } from "./segments/23rd-st-rev.js";
