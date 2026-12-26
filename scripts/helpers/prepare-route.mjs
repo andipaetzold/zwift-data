@@ -8,8 +8,7 @@ export async function prepareRoute(item, segmentsWithLatLng) {
     if (
         item.map === "" ||
         item.map === "GRAVEL MOUNTAIN" || // skip until release or map bounds are available
-        item.name === "Critcade Test" || // skip test route
-        item.name === "Hilltop Hustle" // not enough data
+        item.name === "Critcade Test" // skip test route
     ) {
         return
     }
