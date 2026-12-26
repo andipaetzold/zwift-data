@@ -1,3 +1,10 @@
+# [2.3.0](https://github.com/andipaetzold/zwift-data/compare/v2.2.1...v2.3.0) (2026-12-26)
+
+
+### Features
+
+* add Hilltop Hustle route ([#244](https://github.com/andipaetzold/zwift-data/issues/244)) ([d8be302](https://github.com/andipaetzold/zwift-data/commit/d8be3022c19f8b23aab58aa2dfcfd8adb35255f7))
+
 ## [2.2.1](https://github.com/andipaetzold/zwift-data/compare/v2.2.0...v2.2.1) (2026-12-11)
 
 
