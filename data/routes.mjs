@@ -2946,6 +2946,7 @@ export const routes = [
     whatsOnZwiftUrl:
       "https://whatsonzwift.com/world/watopia/route/hilltop-hustle",
     zwiftInsiderPath: "hilltop-hustle",
+    zwifterBikesPath: "hilltop-hustle",
   },
   {
     id: 1367364772,

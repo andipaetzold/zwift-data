@@ -11415,7 +11415,7 @@ export const routes: ReadonlyArray<Route> = (
       "https://www.strava.com/segments/39270834",
       "https://zwiftinsider.com/route/hilltop-hustle",
       "https://whatsonzwift.com/world/watopia/route/hilltop-hustle",
-      undefined,
+      "https://zwifterbikes.web.app/route/hilltop-hustle",
     ],
     [
       3974965857,
